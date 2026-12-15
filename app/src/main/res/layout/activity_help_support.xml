@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F9FC">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:paddingBottom="80dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="24dp">
+
+                <ImageView
+                    android:id="@+id/btnBack"
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerInParent="true"
+                    android:src="@drawable/ic_back"
+                    app:tint="#111827" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="16dp"
+                    android:layout_toEndOf="@id/btnBack"
+                    android:text="Help &amp; Support"
+                    android:textColor="#111827"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/smallProfileHeader"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerInParent="true"
+                    android:src="@drawable/ic_profilee"
+                    app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.App.Corner.Circle" />
+            </RelativeLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="20dp"
+                android:text="How can we help you\ntoday?"
+                android:textColor="#01231E"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:background="@drawable/bg_notification_card"
+                android:elevation="1dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="32dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/ic_search"
+                    app:tint="#9CA3AF" />
+
+                <EditText
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="12dp"
+                    android:background="@null"
+                    android:hint="Search for questions, rules, or guides..."
+                    android:textColorHint="#9CA3AF"
+                    android:textSize="14sp"
+                    android:textColor="#111827"
+                    android:importantForAutofill="no"
+                    android:inputType="text" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:text="SUPPORT CATEGORIES"
+                android:textColor="#6B7280"
+                android:textSize="12sp"
+                android:letterSpacing="0.05"
+                android:textStyle="bold" />
+
+            <LinearLayout style="@style/SupportCardStyle">
+                <ImageView style="@style/SupportIconBoxStyle" android:src="@drawable/ic_profilee" />
+                <TextView style="@style/SupportTitleStyle" android:text="Account" />
+                <TextView style="@style/SupportDescStyle" android:text="Manage profile settings, security, and notification preferences." />
+            </LinearLayout>
+
+            <LinearLayout style="@style/SupportCardStyle">
+                <ImageView style="@style/SupportIconBoxStyle" android:src="@drawable/ic_payment" />
+                <TextView style="@style/SupportTitleStyle" android:text="Payments" />
+                <TextView style="@style/SupportDescStyle" android:text="Billing history, refund status, and payment method management." />
+            </LinearLayout>
+
+            <LinearLayout style="@style/SupportCardStyle" android:layout_marginBottom="32dp">
+                <ImageView style="@style/SupportIconBoxStyle" android:src="@drawable/ic_search" />
+                <TextView style="@style/SupportTitleStyle" android:text="Court Rules" />
+                <TextView style="@style/SupportDescStyle" android:text="Game etiquette, equipment guidelines, and booking policies." />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:text="COMMON QUESTIONS"
+                android:textColor="#6B7280"
+                android:textSize="12sp"
+                android:letterSpacing="0.05"
+                android:textStyle="bold" />
+
+            <RelativeLayout style="@style/QuestionRowStyle">
+                <TextView style="@style/QuestionTextStyle" android:text="How do I cancel a court booking?" />
+                <ImageView style="@style/QuestionChevronStyle" />
+                <View style="@style/QuestionDividerStyle" />
+            </RelativeLayout>
+
+            <RelativeLayout style="@style/QuestionRowStyle">
+                <TextView style="@style/QuestionTextStyle" android:text="Can I rent rackets at the venue?" />
+                <ImageView style="@style/QuestionChevronStyle" />
+                <View style="@style/QuestionDividerStyle" />
+            </RelativeLayout>
+
+            <RelativeLayout style="@style/QuestionRowStyle" android:layout_marginBottom="40dp">
+                <TextView style="@style/QuestionTextStyle" android:text="How do I join a competitive league?" />
+                <ImageView style="@style/QuestionChevronStyle" />
+                <View style="@style/QuestionDividerStyle" />
+            </RelativeLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnContactSupport"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="24dp"
+        android:backgroundTint="#01231E"
+        app:cornerRadius="24dp"
+        android:paddingHorizontal="24dp"
+        android:text="Contact Support"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:icon="@drawable/ic_menu"
+        app:iconPadding="8dp"
+        app:iconGravity="textStart"
+        app:iconTint="#FFFFFF" />
+
+</RelativeLayout>

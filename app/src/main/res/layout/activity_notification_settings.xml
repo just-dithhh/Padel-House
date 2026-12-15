@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F9FC">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="24dp">
+
+                <ImageView
+                    android:id="@+id/btnBack"
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerInParent="true"
+                    android:src="@drawable/ic_back"
+                    app:tint="#111827" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="16dp"
+                    android:layout_toEndOf="@id/btnBack"
+                    android:text="Notification Settings"
+                    android:textColor="#111827"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/smallProfileHeader"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerInParent="true"
+                    android:src="@drawable/ic_profilee"
+                    app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.App.Corner.Circle" />
+            </RelativeLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Manage how you stay connected"
+                android:textColor="#111827"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="24dp"
+                android:lineSpacingMultiplier="1.2"
+                android:text="Customize your notifications to receive updates about your bookings, matches, and exclusive offers."
+                android:textColor="#4B5563"
+                android:textSize="14sp" />
+
+            <LinearLayout style="@style/NotificationCardStyle">
+                <ImageView
+                    style="@style/NotifIconBoxStyle"
+                    android:src="@drawable/ic_calendar"
+                    android:background="@drawable/bg_icon_green_light"/>
+
+                <LinearLayout style="@style/NotifContentBoxStyle">
+                    <TextView style="@style/NotifTitleStyle" android:text="Booking Reminders" />
+                    <TextView style="@style/NotifDescStyle" android:text="Receive alerts before your scheduled court time." />
+                </LinearLayout>
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:id="@+id/switchBookingReminders"
+                    style="@style/CustomSwitchStyle"
+                    android:checked="true" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/NotificationCardStyle">
+                <ImageView
+                    style="@style/NotifIconBoxStyle"
+                    android:src="@drawable/ic_search"
+                    android:background="@drawable/bg_icon_lime_light"/>
+
+                <LinearLayout style="@style/NotifContentBoxStyle">
+                    <TextView style="@style/NotifTitleStyle" android:text="Match Invitations" />
+                    <TextView style="@style/NotifDescStyle" android:text="Get notified when friends or players invite you to a match." />
+                </LinearLayout>
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:id="@+id/switchMatchInvitations"
+                    style="@style/CustomSwitchStyle"
+                    android:checked="true" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/NotificationCardStyle">
+                <ImageView
+                    style="@style/NotifIconBoxStyle"
+                    android:src="@drawable/ic_help"
+                    android:background="@drawable/bg_icon_gray_light"/>
+
+                <LinearLayout style="@style/NotifContentBoxStyle">
+                    <TextView style="@style/NotifTitleStyle" android:text="Promotion Alerts" />
+                    <TextView style="@style/NotifDescStyle" android:text="Exclusive discounts on court rentals and equipment." />
+                </LinearLayout>
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:id="@+id/switchPromotionAlerts"
+                    style="@style/CustomSwitchStyle"
+                    android:checked="false" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/NotificationCardStyle">
+                <ImageView
+                    style="@style/NotifIconBoxStyle"
+                    android:src="@drawable/ic_bell"
+                    android:background="@drawable/bg_icon_blue_light"/>
+
+                <LinearLayout style="@style/NotifContentBoxStyle">
+                    <TextView style="@style/NotifTitleStyle" android:text="App Updates" />
+                    <TextView style="@style/NotifDescStyle" android:text="New features, performance enhancements, and bug fixes." />
+                </LinearLayout>
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:id="@+id/switchAppUpdates"
+                    style="@style/CustomSwitchStyle"
+                    android:checked="true" />
+            </LinearLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="32dp"
+                android:background="@drawable/bg_need_help_card"
+                android:padding="24dp">
+
+                <TextView
+                    android:id="@+id/txtNeedHelp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Need help?"
+                    android:textColor="#FFFFFF"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txtNeedHelpDesc"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/txtNeedHelp"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginEnd="40dp"
+                    android:lineSpacingMultiplier="1.2"
+                    android:text="If you're not receiving notifications after enabling them, please check your system settings."
+                    android:textColor="#E5E7EB"
+                    android:textSize="14sp" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnSystemSettings"
+                    android:layout_width="wrap_content"
+                    android:layout_height="46dp"
+                    android:layout_below="@id/txtNeedHelpDesc"
+                    android:layout_marginTop="20dp"
+                    android:background="@drawable/bg_white_btn"
+                    android:paddingHorizontal="20dp"
+                    android:text="Open System Settings"
+                    android:textAllCaps="false"
+                    android:textColor="#0D3B32"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </RelativeLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+
+
+</RelativeLayout>
